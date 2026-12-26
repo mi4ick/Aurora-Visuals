@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "dev.aurora.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["WorldTimeMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
